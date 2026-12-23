@@ -1,6 +1,6 @@
 # Dailycious Studio
 
-> Bilingual (**English default** & **French**) digital e-commerce storefront for **10 virtual multimedia kits** celebrating joyful, inclusive social events. Published at [https://myshop.ai.studio](https://myshop.ai.studio).
+> Bilingual (**English default** & **French**) digital e-commerce storefront for **10 virtual multimedia kits** celebrating joyful, inclusive social events. Published at [https://shoppi.ai.studio](https://shoppi.ai.studio).
 
 ## Highlights
 
@@ -33,7 +33,7 @@ npx --yes tsx --test lib/domain/core.test.ts
 | **Buyers & Users** | [docs/USER_GUIDE.md](docs/USER_GUIDE.md) |
 | **Developers** | [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) |
 | **API & Webhooks** | [docs/API_REFERENCE.md](docs/API_REFERENCE.md) |
-| **Deployment (`myshop.ai.studio`)** | [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md) |
+| **Deployment (`shoppi.ai.studio`)** | [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md) |
 | **AI Coding Agents** | [AGENTS.md](AGENTS.md) |
 | **Contributors** | [CONTRIBUTING.md](CONTRIBUTING.md) |
 | **Community Standards** | [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) |

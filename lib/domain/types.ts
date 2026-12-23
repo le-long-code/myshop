@@ -3,7 +3,7 @@ export type Locale = 'en' | 'fr';
 export const DEFAULT_LOCALE: Locale = 'en';
 export const SUPPORTED_LOCALES: readonly Locale[] = ['en', 'fr'] as const;
 export const LOCALE_COOKIE_NAME = 'dailycious_locale';
-export const CANONICAL_SITE_URL = 'https://myshop.ai.studio';
+export const CANONICAL_SITE_URL = 'https://shoppi.ai.studio';
 
 export type ProductCategory = 'video' | 'photo' | 'audio' | 'templates';
 export type LicenseType = 'personal' | 'commercial';

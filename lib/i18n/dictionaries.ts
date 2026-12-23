@@ -388,7 +388,7 @@ export const dictionaries: Record<Locale, Dictionary> = {
       privacy: 'Privacy Policy',
       terms: 'License Terms',
       accessibility: 'WCAG AA Accessibility',
-      copyright: '© 2026 Dailycious Studio · Published at myshop.ai.studio',
+      copyright: '© 2026 Dailycious Studio · Published at shoppi.ai.studio',
       languageLabel: 'Language',
     },
     toast: {
@@ -606,7 +606,7 @@ export const dictionaries: Record<Locale, Dictionary> = {
       privacy: 'Confidentialité',
       terms: 'Conditions de licence',
       accessibility: 'Accessibilité WCAG AA',
-      copyright: '© 2026 Dailycious Studio · Publié sur myshop.ai.studio',
+      copyright: '© 2026 Dailycious Studio · Publié sur shoppi.ai.studio',
       languageLabel: 'Langue',
     },
     toast: {

@@ -2,7 +2,7 @@
 
 ## Supported Versions
 
-The latest `main` branch deployed at `https://myshop.ai.studio` receives security updates.
+The latest `main` branch deployed at `https://shoppi.ai.studio` receives security updates.
 
 ## Built-In Safeguards
 

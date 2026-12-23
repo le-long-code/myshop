@@ -29,6 +29,6 @@ Validates the HMAC-SHA256 signature and expiration timestamp. Streams the matchi
 
 ## Public SEO & GEO Routes
 - `GET /sitemap.xml` — Dynamic bilingual sitemap with `hreflang` alternates.
-- `GET /robots.txt` — Crawler policy referencing `https://myshop.ai.studio/sitemap.xml`.
+- `GET /robots.txt` — Crawler policy referencing `https://shoppi.ai.studio/sitemap.xml`.
 - `GET /llms.txt` — Concise bilingual AI-discovery manifest.
 - `GET /llms-full.txt` — Full bilingual product catalog, pricing, and FAQ manifest.

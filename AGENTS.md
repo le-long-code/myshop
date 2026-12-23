@@ -1,6 +1,6 @@
 # AI Agent Instructions (`AGENTS.md`)
 
-This file guides automated coding agents collaborating on **Dailycious Studio** (`https://myshop.ai.studio`).
+This file guides automated coding agents collaborating on **Dailycious Studio** (`https://shoppi.ai.studio`).
 
 ## Core Rules
 

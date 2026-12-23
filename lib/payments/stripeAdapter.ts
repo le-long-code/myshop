@@ -22,5 +22,5 @@ export function getAppBaseUrl(reqOrigin?: string | null): string {
   if (reqOrigin && /^https?:\/\//i.test(reqOrigin)) {
     return reqOrigin.replace(/\/+$/, '');
   }
-  return 'https://myshop.ai.studio';
+  return 'https://shoppi.ai.studio';
 }

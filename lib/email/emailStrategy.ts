@@ -72,7 +72,7 @@ export class UnconfiguredEmailAdapter implements IEmailStrategy {
 export function createEmailStrategy(): IEmailStrategy {
   const apiKey = process.env.RESEND_API_KEY?.trim();
   const from =
-    process.env.RESEND_FROM_EMAIL?.trim() || 'Dailycious Studio <orders@myshop.ai.studio>';
+    process.env.RESEND_FROM_EMAIL?.trim() || 'Dailycious Studio <orders@shoppi.ai.studio>';
 
   if (!apiKey) {
     return new UnconfiguredEmailAdapter();
