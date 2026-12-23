@@ -1,0 +1,67 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@theme inline {
+  --font-display: var(--font-bricolage), "Bricolage Grotesque", system-ui, sans-serif;
+  --font-sans: var(--font-jakarta), "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains), "JetBrains Mono", ui-monospace, monospace;
+}
+
+:root {
+  --bg-canvas: #faf9fc;
+  --bg-surface: #ffffff;
+  --bg-subtle: #f2f0f7;
+  --ink-primary: #181826;
+  --ink-secondary: #555468;
+  --border-hairline: rgba(24, 24, 38, 0.08);
+  --accent-coral: #ff5e62;
+  --accent-tangerine: #ff9966;
+  --accent-violet: #7c3aed;
+  --accent-teal: #0891b2;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--bg-canvas);
+  color: var(--ink-primary);
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.gradient-brand {
+  background-image: linear-gradient(115deg, #ff5e62 0%, #ff8a5b 35%, #7c3aed 78%, #0891b2 100%);
+}
+
+.gradient-brand-text {
+  background-image: linear-gradient(110deg, #e11d48 0%, #ea580c 30%, #7c3aed 72%, #0891b2 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.gradient-soft-ambient {
+  background-image:
+    radial-gradient(600px circle at 12% 10%, rgba(255, 94, 98, 0.14), transparent 60%),
+    radial-gradient(560px circle at 88% 12%, rgba(124, 58, 237, 0.14), transparent 60%),
+    radial-gradient(520px circle at 52% 90%, rgba(8, 145, 178, 0.1), transparent 65%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

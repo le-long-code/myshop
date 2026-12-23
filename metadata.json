@@ -1,0 +1,6 @@
+{
+  "name": "Dailycious Studio",
+  "description": "Bilingual (English & French) digital storefront for 10 inclusive virtual multimedia packs with secure Stripe Checkout, signed instant downloads, Resend receipt emails, and Firebase customer library.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
